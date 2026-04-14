@@ -1,0 +1,25 @@
+run_agent.py
+  8a0ff9ef7336e6f1 940-945,948
+hermes_cli/auth.py
+  8a0ff9ef7336e6f1 198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "d876df1ec541f17fdc51ba18e72738484e6c4c6d",
+  "prompts": {
+    "8a0ff9ef7336e6f1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf27b58b-bdff-4bf8-a626-72ecbb3f2936",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "nami4d",
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 2,
+      "accepted_lines": 8,
+      "overriden_lines": 0
+    }
+  }
+}
